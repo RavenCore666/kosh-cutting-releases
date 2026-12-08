@@ -1,1 +1,11 @@
-{"schema":1,"plugins":[]}
+{
+  "schema": 1,
+  "plugins": [
+    {
+      "id": "kosh-cutting-diagnostics",
+      "version": "0.2.25",
+      "sha256": "c0ff7fa52b17755bd73c5f98ece6f2af72376acae4c7cb1f2d886a341e6a2f94",
+      "url": "https://github.com/RavenCore666/kosh-cutting-releases/releases/download/v0.2.25/kosh-cutting-diagnostics-0.2.25.zip"
+    }
+  ]
+}
